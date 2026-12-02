@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-02",
+  "files": [
+    {
+      "name": "baseline_raw_evidence.zip",
+      "bytes": 2074219,
+      "sha256": "9f3af03fa06ec98eeb5817da7df4043b2d59623d9fa754bc6786dbd3a70528ed"
+    },
+    {
+      "name": "grpo_raw_evidence.zip",
+      "bytes": 15309165,
+      "sha256": "61777eb05f573377c72ca0b39bdeb1ce042e337789a55ae79e671f29a00f122c"
+    },
+    {
+      "name": "P02_Enhancing_Reasoning_Capability_in_LLMs_student.ipynb",
+      "bytes": 80804,
+      "sha256": "f7a227878203414d3bd93de468fb30e990963ccc66afc5713a42c3cd9b220204"
+    },
+    {
+      "name": "P02_existing_grpo_candidate_DRAFT.ipynb",
+      "bytes": 108903,
+      "sha256": "ad7e4be979468154e13b9b004dd0f92e89080126bbdc6ede36ec8ac86051f3dc"
+    },
+    {
+      "name": "P02_research_artifacts_20261202.zip",
+      "bytes": 78831849,
+      "sha256": "64a0c5ca92aa35faf7868fb64021f9df30cc12b77158433aabbaf1741a8daf4c"
+    },
+    {
+      "name": "P02_source_and_summaries_20261202.zip",
+      "bytes": 4201332,
+      "sha256": "bb0f9cc1e33b0ec92285d1ebc7deda9c9ff192d9dccf2f4093300695deaed3ac"
+    },
+    {
+      "name": "UPLOAD_MANIFEST.json",
+      "bytes": 4389962,
+      "sha256": "aaf5deca97b8ef4b652bb1e453bfbd728ed390eeb256251d4b243ffc371907cb"
+    },
+    {
+      "name": "vote_scaling_raw_evidence.zip",
+      "bytes": 1606529,
+      "sha256": "fabd839f93237218ecefd32df30a5fd82f5a8171f1cc1bc0c15700c59a7445c0"
+    }
+  ],
+  "material_manifest": "UPLOAD_MANIFEST.json",
+  "selected_model": "SFT500 -> GRPO1400; Qwen2-1.5B-Instruct LoRA",
+  "status": "historical candidate; unexecuted draft; formal acceptance incomplete"
+}
