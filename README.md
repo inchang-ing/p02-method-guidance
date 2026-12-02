@@ -26,3 +26,10 @@
 - 公开副本已处理姓名、学号、私有本机路径和凭据字面量；LoRA 权重原字节保留，原始本地材料未修改。基座、tokenizer、数据集和课程 GPU 环境需另行准备。
 - PDF 与最初文档 ZIP 的散列仍见 `manifest.json`；原文档 ZIP 中 README 是最初仅含文档的快照。
 - 完整课程要求中的截止时间来自用户提供的课程通知；如教师更新，以最新公告为准。
+
+## 原始模板与课程环境补充
+
+- [83格原始下载模板](P02_original_download_83cells.ipynb)：保留练习占位，区别于85格已实现工作副本。
+- [学校地址、模型/GSM8K路径与版本核对说明](P02_COURSE_PATHS.md)。
+- [课程环境文件包](P02_course_environment_20261202.zip)：原字节 pyproject.toml、uv.lock、.python-version、课程 README、环境和内核记录；[散列清单](P02_COURSE_ENVIRONMENT_MANIFEST.json)。
+- 路径和学校运行版本来自历史归档；当前学校文件存在性、新隔离环境部署及GPU验收仍需实时核对。

@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-02",
+  "course_git_commit": "62e09c0555f24b45667d1cd0ed4eb930d97f08b8",
+  "course_repository": "https://github.com/chaoshu1201/reasoning-and-agents-education",
+  "jupyterhub": "https://hub.comp-teach.qmul.ac.uk/",
+  "live_school_check_performed": false,
+  "critical_locked_versions_match_archived_actual": true,
+  "archived_actual": {
+    "python": "3.12.15 (main, Oct 13 2026, 16:52:04) [GCC 15.3.0]",
+    "packages": {
+      "torch": "2.10.0",
+      "trl": "0.24.0",
+      "transformers": "4.57.6",
+      "peft": "0.18.1",
+      "unsloth": "2026.3.10",
+      "vllm": "0.18.0",
+      "datasets": "4.3.0"
+    }
+  },
+  "files": [
+    {
+      "path": "course_environment/.python-version",
+      "bytes": 5,
+      "sha256": "7b55f8e67b5623c4bef3fa691288da9437d79d3aba156de48d481db32ac7d16d"
+    },
+    {
+      "path": "course_environment/environment_actual.json",
+      "bytes": 259,
+      "sha256": "1ced78c92afaecb87c2b68fdc092a829c11af48cd7b05f87114d0bb3dcbe20ed"
+    },
+    {
+      "path": "course_environment/pyproject.toml",
+      "bytes": 500,
+      "sha256": "02e6d763f29e352639be1c16b338b5c76531c3e7e640ee072d7d567b33ce555d"
+    },
+    {
+      "path": "course_environment/README.md",
+      "bytes": 5620,
+      "sha256": "582eaaa70776344bddad48819b119072beaec96f80ecbd5ac7c8b18bc2eee110"
+    },
+    {
+      "path": "course_environment/school_kernel_readiness.json",
+      "bytes": 731,
+      "sha256": "672853f2d126716d705572e290e6917ea06702fd71d99fa696a1e6b4dc3fce1c"
+    },
+    {
+      "path": "course_environment/uv.lock",
+      "bytes": 980561,
+      "sha256": "7c163f3a55fb250a77dd76ef9ed17be0e67633e896641af4725321f0e926579b"
+    },
+    {
+      "path": "P02_COURSE_PATHS.md",
+      "bytes": 3408,
+      "sha256": "703e52aced1a551b4030c9ad8140c7377fdf5dd57ec1a849f131012799a879d3"
+    },
+    {
+      "path": "P02_original_download_83cells.ipynb",
+      "bytes": 68542,
+      "sha256": "917192790dc73687a908afcb854fcccdaf30f0efbf106d4bbaf5bfe1d55a78e6"
+    }
+  ]
+}
